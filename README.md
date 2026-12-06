@@ -98,5 +98,5 @@ Invoke-RestMethod "$($cfg.supabaseUrl)/rest/v1/tasks?select=*,categories(name)&c
 
 ## Pull Requests
 
-- Statistics page implemented by my partner in this repository: _add link after merge_
-- Statistics page implemented by me in my partner's repository: _add link after merge_
+- Statistics page implemented by my partner in this repository: https://github.com/Tur-Maksym-79828/vistula-task-manager-extended/pull/1
+- Statistics page implemented by me in my partner's repository: https://github.com/mtrxxp/vistula-task-manager-extended/pull/1
