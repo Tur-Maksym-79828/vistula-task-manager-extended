@@ -33,16 +33,3 @@ create policy "demo read tasks" on public.tasks for select to anon using (true);
 create policy "demo create tasks" on public.tasks for insert to anon with check (true);
 create policy "demo update tasks" on public.tasks for update to anon using (true) with check (true);
 create policy "demo delete tasks" on public.tasks for delete to anon using (true);
-
--- Sample data
-insert into public.categories (name) values ('University'), ('Work'), ('Personal');
-
-insert into public.tasks (title, description, completed, category_id)
-select v.title, v.description, v.completed, c.id
-from (values
-  ('Finish IT team project', 'Extended Task Manager', false, 'University'),
-  ('Read lecture notes', null, true, 'University'),
-  ('Prepare weekly report', null, false, 'Work'),
-  ('Buy groceries', 'Milk, bread, eggs', false, 'Personal')
-) as v (title, description, completed, category)
-join public.categories c on c.name = v.category;

@@ -15,9 +15,21 @@ Static HTML/CSS/JavaScript application using the Supabase REST API, without a bu
 - Display and create categories, assign or change the category of a task
 - Filter tasks by category and completion status (the filters can be combined)
 
+## Screenshots
+
+Taken from the application running locally against the Supabase database.
+
+**Categories, task form and task list**
+
+![Task list with category names](screenshots/tasks.png)
+
+**Filter: incomplete tasks in the University category**
+
+![Filtered task list](screenshots/filters.png)
+
 ## Database structure
 
-The full SQL, including Row Level Security policies and sample data, is in [database.sql](database.sql).
+The full SQL, including Row Level Security policies, is in [database.sql](database.sql).
 
 **categories**
 
